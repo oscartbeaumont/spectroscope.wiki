@@ -50,6 +50,8 @@ await app.execute(async (app, window, BrowserWindow) => window.loadURL("https://
 
 ### Audit Accessibility
 
+**Note: Running this test with a content security policy enabled may result in the test failing. This is a bug in Spectroscope**
+
 Spectroscope is able to run [Google Chrome's Accessibility Developer Tools](https://github.com/GoogleChrome/accessibility-developer-tools) to review the browser content of your application for accessibility issues.
 
 ```javascript
